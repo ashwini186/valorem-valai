@@ -1,0 +1,76 @@
+# ============================================================
+# Secrets / environment
+# ============================================================
+.env
+.env.*
+*.env
+*.env.*
+
+# ============================================================
+# Python runtime
+# ============================================================
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ============================================================
+# Runtime/generated data
+# ============================================================
+uploads/
+outputs/
+logs/
+cache/
+.cache/
+tmp/
+temp/
+
+*.log
+*.pid
+
+# ============================================================
+# Local/generated application data
+# ============================================================
+mac_local_uploads/
+concall_highlights_outputs/
+quarantine/
+
+# ============================================================
+# Manual backup files made before Git
+# ============================================================
+*.bak
+*.save
+*.save.*
+*.before_*
+*_before_*
+*_backup_*
+*_bad_patch_*
+*_broken_*
+*_overpatched_*
+
+# ============================================================
+# OS/editor
+# ============================================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Extra editor / manual backup patterns
+*.swp
+*.swo
+*.backup
+*.backup_*
+*.backup-*
+
+# Credential/key files
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+*credentials*.json
+*service-account*.json
+*service_account*.json
